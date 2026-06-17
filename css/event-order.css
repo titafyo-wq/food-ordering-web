@@ -1,0 +1,137 @@
+.event-container {
+    display: flex;
+    gap: 50px;
+    padding: 60px 5%;
+    max-width: 2200px;
+    margin: 0 auto;
+    align-items: center;
+    min-height: 80vh;
+    justify-content: center;
+
+    position: relative;
+    overflow: hidden;
+}
+.event-container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    background-image: url('/images/ceremoneyy.jpg');
+    background-size: cover;
+    background-position: center;
+
+    filter: blur(3px);
+    transform: scale(1.1); /* prevents edge gaps */
+
+    z-index: 0;
+}
+.event-info,
+.event-form-wrapper {
+    position: relative;
+    z-index: 1;
+}
+.event-info {
+    flex: 1;
+    max-width: 300px;
+}
+
+.event-info h2 {
+    font-size: 3rem;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.event-info p {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+.perks {
+    list-style: none;
+    padding: 0;
+}
+
+.perks li {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    background: var(--card-bg);
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 4px solid var(--primary-color);
+}
+
+.event-form-wrapper {
+    flex: 1;
+    background-color: var(--card-bg);
+    padding: 40px;
+    border-radius: 15px;
+    border: 1px solid #333;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    max-width: 700px;
+    
+}
+
+.event-form-wrapper h3 {
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+    text-align: center;
+}
+
+.input-row {
+    display: flex;
+    gap: 20px;
+}
+
+.input-row .input-group {
+    flex: 1;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.input-group input, 
+.input-group select, 
+.input-group textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #444;
+    background-color: #111;
+    color: white;
+    outline: none;
+    transition: var(--transition);
+}
+
+.input-group input:focus, 
+.input-group select:focus, 
+.input-group textarea:focus {
+    border-color: var(--primary-color);
+}
+
+.w-100 {
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .event-container {
+        flex-direction: column;
+    }
+    .input-row {
+        flex-direction: column;
+        gap: 0;
+    }
+}

@@ -1,0 +1,120 @@
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 100px 5%;
+    min-height: 80vh;
+
+    position: relative;
+    overflow: hidden;
+}
+
+/* Blurred background only */
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background-image: url("https://i.pinimg.com/736x/d3/29/ef/d329ef147c001b9552c6525316a667c6.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    filter: blur(5px);
+    transform: scale(1.05);
+
+    z-index: -1;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 800px;
+    position: relative;
+    z-index: 1;
+}
+
+.flag{
+    width: 20px;
+    height: 20px;
+    margin: 20px 10px 0 0;
+    display: flex;
+    flex-direction: row;
+}
+
+.logo{
+   display: flex;
+   flex-direction: row;
+   margin-left: -70px;
+   justify-content: end;
+}
+
+.logo h1{
+    font-size: 40px;
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    font-family: "PT Serif", serif;
+}
+
+.highlight {
+    color: var(--primary-color);
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    margin-bottom: 40px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    position: relative;
+    z-index: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 500px;
+    animation: float 3s ease-in-out infinite;
+}
+
+.navbar{ 
+    margin-left: 0;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0px); }
+}
+
+@media (max-width: 992px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 5%;
+    }
+    
+    .hero-content h1 {
+        font-size: 3rem;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image {
+        margin-top: 50px;
+        justify-content: center;
+    }
+}

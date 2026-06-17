@@ -1,0 +1,136 @@
+/* Admin Global */
+.admin-bg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url("https://i.pinimg.com/736x/d3/29/ef/d329ef147c001b9552c6525316a667c6.jpg") no-repeat center center/cover;
+    background-attachment: fixed;
+}
+
+.admin-login-container {
+    width: 100%;
+    max-width: 800px;
+}
+
+.admin-login-card {
+    background: rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(10px);
+    padding: 60px;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.input-group input, .input-group select, .input-group textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #444;
+    background: #111;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.w-100 { width: 100%; }
+
+/* Dashboard Layout */
+.admin-layout {
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    background-color: #111;
+    border-right: 1px solid #333;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-logo {
+    font-size: 1.5rem;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.sidebar-nav {
+    list-style: none;
+    padding: 0;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sidebar-nav li {
+    padding: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 600;
+}
+
+.sidebar-nav li:hover { background: #222; }
+.sidebar-nav li.active { background: var(--primary-color); color: black; }
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    padding: 40px;
+    overflow-y: auto;
+    background-color: var(--bg-color);
+}
+
+.admin-section { display: none; }
+.active-section { display: block; animation: fadeIn 0.4s ease-in; }
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Stats Cards */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.stat-card {
+    background: var(--card-bg);
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #333;
+    text-align: center;
+}
+#food-price,#food-img,#food-name,#food-category{
+    padding: 8px;
+    border-radius: 8px;
+}
+#food-desc{
+     padding: 40px;
+    border-radius: 8px;
+}
+
+.stat-card h3 { font-size: 1rem; color: var(--text-muted); margin-bottom: 10px; }
+.stat-card p { font-size: 2rem; font-weight: bold; }
+
+/* Tables */
+.table-responsive { overflow-x: auto; background: var(--card-bg); border-radius: 10px; border: 1px solid #333; }
+.admin-table { width: 100%; border-collapse: collapse; text-align: left; }
+.admin-table th, .admin-table td { padding: 15px; border-bottom: 1px solid #333; }
+.admin-table th { background: #111; color: var(--primary-color); }
+.admin-table tr:hover { background: rgba(255, 215, 0, 0.05); }
+
+/* Buttons & Inputs */
+.status-select { padding: 8px; background: #222; color: white; border: 1px solid #444; border-radius: 5px; }
+.btn-sm { padding: 5px 10px; font-size: 0.8rem; }
+.btn-danger { background: #ff4757; color: white; border: none; cursor: pointer; border-radius: 5px; }
+
+/* Add Food Form */
+.add-food-card { background: var(--card-bg); padding: 25px; border-radius: 10px; border: 1px solid #333; margin-top: 20px; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-top: 15px; }

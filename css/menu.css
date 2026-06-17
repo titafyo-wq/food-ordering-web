@@ -1,0 +1,85 @@
+.menu-container {
+    padding: 0px 5%;
+    margin-top: 0px;
+}
+
+.menu-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 35px;
+}
+
+.menu-filters {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.food-card {
+    background-color: var(--card-bg);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: var(--transition);
+    border: 1px solid #333;
+}
+
+.food-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(255, 215, 0, 0.1);
+}
+
+.food-img {
+    width: 90%;
+    height: 100px;
+    object-fit: cover;
+}
+
+.food-info {
+    padding: 20px;
+}
+
+.food-name {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.food-desc {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+}
+
+.food-price {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.food-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.food-actions .btn {
+    flex: 1;
+    font-size: 0.9rem;
+    padding: 10px;
+    text-align: center;
+}
+.menuimg{
+    width: 400px;
+    margin: 5px 0 0 650px;
+    
+}
+.navbar{
+    margin-bottom: 0px;
+}
